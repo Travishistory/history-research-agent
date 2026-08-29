@@ -1,0 +1,24 @@
+# Dependencies (reinstall with `npm install`)
+node_modules/
+
+# Local data / archives — never commit real databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime artifacts
+.classification_report.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets / local env
+.env
+*.local
+
+# OS
+.DS_Store
+Thumbs.db

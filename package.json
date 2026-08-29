@@ -1,0 +1,28 @@
+{
+  "name": "history-research-agent",
+  "version": "1.0.0",
+  "description": "A WorkBuddy skill that turns a seed historical source into a fully cited 史料长编 (source compilation) by having an LLM find narrative gaps,检索 a local SQLite archive, and synthesize the results.",
+  "keywords": [
+    "digital-humanities",
+    "history",
+    "archive",
+    "llm",
+    "rag",
+    "workbuddy",
+    "ocr",
+    "sqlite"
+  ],
+  "author": "Travishistory",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Travishistory/history-research-agent.git"
+  },
+  "scripts": {
+    "install:inspector": "npm install @firecrawl/pdf-inspector",
+    "test": "echo \"No automated tests yet. See README for manual verification.\" && exit 0"
+  },
+  "dependencies": {
+    "@firecrawl/pdf-inspector": "^1.17.0"
+  }
+}
