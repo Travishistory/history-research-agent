@@ -6,6 +6,10 @@ English first; 中文说明见下方 [中文](#中文说明).
 
 ---
 
+## Abstract
+
+`history-research-agent` is an open-source workflow for digitally assisted historical source compilation (*史料长编*). Given one or a few seed documents, a large language model identifies narrative gaps in the source, generates high-precision retrieval queries, and searches a researcher-controlled **local SQLite archive** for supplementary material. The pipeline then synthesizes seed and retrieved evidence into a time-ordered compilation in which every claim is tagged with its source card (`{材料X: 文件名}`), so that no assertion rests on model-generated content without a citable origin. An optional OCR triage stage ingests scanned PDFs. The database schema and the model are fully configurable — it works against any SQLite table and any OpenAI-compatible endpoint (DeepSeek, Ollama, Qwen, GLM, or a local server). It is intended for digital-history and archival research where **provenance and reproducibility** are first-class concerns.
+
 ## What it does
 
 Given one or a few starting documents (e.g. a memoir, a local gazetteer entry, an oral-history transcript), the agent:
